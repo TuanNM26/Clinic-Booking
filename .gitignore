@@ -37,3 +37,8 @@ lerna-debug.log*
 # Env files (added)
 src/common/configs/.env-dev
 src/common/configs/.env-staging
+
+# environment
+.env
+.env.*
+!.env.example
