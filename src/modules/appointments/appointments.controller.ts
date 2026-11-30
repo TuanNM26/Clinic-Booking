@@ -20,7 +20,6 @@ import {
 import { AppointmentsService } from './services/appointments.service';
 import { CreateAppointmentDto } from './dto';
 import { UpdateAppointmentDto } from './dto';
-import * as XLSX from 'xlsx';
 import { Appointment } from './entities/appointment.entity';
 import { AppointmentResponseDto } from './dto';
 import { CurrentUser } from 'src/common/decorator/currentUser.decorator';

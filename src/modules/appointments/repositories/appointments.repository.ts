@@ -16,7 +16,6 @@ import { AppointmentStatus } from 'src/common/enum/status.enum';
 import { ShiftsService } from 'src/modules/shifts/services/shifts.service';
 import { DoctorShiftsService } from 'src/modules/doctor-shifts/services/doctor-shifts.service';
 import { AppointmentStatisticsDto } from '../dto/appointment-statistics.dto';
-import dayjs from 'dayjs';
 import { Between } from 'typeorm';
 import * as moment from 'moment';
 @Injectable()
