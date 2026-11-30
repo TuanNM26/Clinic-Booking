@@ -36,7 +36,10 @@ const envPath = path.join(__dirname, './configs/.env-dev');
 @Module({
   imports: [
     ConfigModule.forRoot({
-      envFilePath: path.join(__dirname, './configs/common/configs/.env-dev'),
+      envFilePath: [
+        path.join(__dirname, './configs/common/configs/.env-dev'),
+        '.env',
+      ],
       isGlobal: true,
     }),
     ScheduleModule.forRoot(),

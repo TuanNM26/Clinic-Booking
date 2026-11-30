@@ -47,7 +47,7 @@ export class ShiftRepository {
       .leftJoinAndSelect('shift.doctorShifts', 'doctorShift')
       .leftJoinAndSelect('doctorShift.doctor', 'doctor')
       .leftJoinAndSelect('doctor.specialization', 'specialization')
-      .where('shift.date = :date', { date })
+      .where('doctorShift.date = :date', { date })
       .andWhere('specialization.id = :specializationId', { specializationId })
       .andWhere('doctor.id = :doctorId', { doctorId })
       .getMany();
