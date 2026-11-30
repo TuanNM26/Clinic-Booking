@@ -7,7 +7,7 @@ const envPath2 = path.resolve(
   __dirname,
   '../../configs/common/configs/.env-dev',
 );
-dotenv.config({ path: envPath2 });
+dotenv.config({ path: [envPath2, '.env'] });
 
 import { User } from '../../modules/users/entities/user.entity';
 import { Role } from '../../modules/roles/entities/role.entity';

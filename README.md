@@ -11,7 +11,7 @@ Backend for a clinic appointment system: doctors register working shifts, patien
 - **Notifications**: emails for new, updated, confirmed and cancelled appointments, rendered from Handlebars templates and sent through a **Bull queue on Redis** so requests are not blocked by SMTP.
 - **Reminders**: a cron job runs every 30 minutes and emails patients about upcoming appointments.
 - **Specializations and statistics**: appointments by status and by specialty, doctor patient counts.
-- **Database migrations and seeding** (TypeORM): roles, permissions, shifts and sample users.
+- **Database migrations and seeding** (TypeORM): roles, permissions, specializations and sample users.
 
 More detail (in Vietnamese): [docs/system-documentation.md](docs/system-documentation.md)
 
@@ -60,4 +60,4 @@ The API runs on `http://localhost:3000`.
 |---|---|
 | `npm run start:dev` | Start in watch mode |
 | `npm run migration:generate` / `migration:run` / `migration:revert` | TypeORM migrations |
-| `npm run seed` | Seed roles, permissions, shifts and users |
+| `npm run seed` | Seed roles, permissions, specializations and sample users |

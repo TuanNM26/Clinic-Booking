@@ -3,6 +3,7 @@ import {
   seedPermissions,
   seedRoles,
   seedRolePermissions,
+  seedSpecializations,
   seedUsers,
 } from './index';
 
@@ -17,6 +18,9 @@ const runSeeder = async () => {
 
     console.log('Seeding role-permissions...');
     await seedRolePermissions(AppDataSource);
+
+    console.log('Seeding specializations...');
+    await seedSpecializations(AppDataSource);
 
     console.log('Seeding users...');
     await seedUsers(AppDataSource);
