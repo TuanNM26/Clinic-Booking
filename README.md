@@ -17,7 +17,7 @@ More detail (in Vietnamese): [docs/system-documentation.md](docs/system-document
 
 ## Tech stack
 
-NestJS · TypeScript · PostgreSQL · TypeORM · Redis · Bull · Passport JWT · Nodemailer + Handlebars · @nestjs/schedule · Jest
+NestJS · TypeScript · PostgreSQL · TypeORM · Redis · Bull · Passport JWT · Nodemailer + Handlebars · @nestjs/schedule
 
 ## Project structure
 
@@ -61,4 +61,3 @@ The API runs on `http://localhost:3000`.
 | `npm run start:dev` | Start in watch mode |
 | `npm run migration:generate` / `migration:run` / `migration:revert` | TypeORM migrations |
 | `npm run seed` | Seed roles, permissions, shifts and users |
-| `npm test` / `npm run test:e2e` | Unit / end-to-end tests |
