@@ -17,7 +17,7 @@ More detail (in Vietnamese): [docs/system-documentation.md](docs/system-document
 
 ## Tech stack
 
-NestJS · TypeScript · PostgreSQL · TypeORM · Redis · Bull · Passport JWT · Nodemailer + Handlebars · @nestjs/schedule
+NestJS · TypeScript · PostgreSQL · TypeORM · Redis · Bull · JWT (jsonwebtoken) · Nodemailer + Handlebars · @nestjs/schedule
 
 ## Project structure
 
